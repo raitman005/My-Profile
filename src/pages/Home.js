@@ -4,20 +4,20 @@ import './Home.css';
 
 const skills = [
   { name: 'WordPress', level: 90 },
-  { name: 'Shopify Liquid', level: 85 },
-  { name: 'PHP / Laravel', level: 80 },
-  { name: 'HTML5 / CSS3', level: 92 },
-  { name: 'JavaScript', level: 75 },
+  { name: 'Shopify Liquid', level: 100 },
+  { name: 'PHP / Laravel', level: 100 },
+  { name: 'HTML5 / CSS3', level: 100 },
+  { name: 'JavaScript', level: 905 },
   { name: 'MySQL', level: 70 },
-  { name: 'ReactJS', level: 60 },
-  { name: 'On-Page SEO', level: 78 },
+  { name: 'ReactJS', level: 80 },
+  { name: 'On-Page SEO', level: 90 },
 ];
 
 const experiences = [
   {
     role: 'Web Developer',
     company: 'zeWebcomm Inc.',
-    period: '2019 — 2025',
+    period: '2019 — 2026',
     desc: 'Customized Shopify Liquid themes, developed custom WordPress plugins, managed SEO and page performance for various clients.',
   },
   {
@@ -29,7 +29,7 @@ const experiences = [
   {
     role: 'Front-End Developer',
     company: 'Neofuture System Solutions, Inc.',
-    period: '2014 — 2016',
+    period: '2015 — 2016',
     desc: 'Converted PSD designs to responsive HTML5/CSS3, built ecommerce websites from scratch, self-learned Laravel PHP framework.',
   },
 ];
